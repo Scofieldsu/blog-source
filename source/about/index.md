@@ -27,9 +27,9 @@ sidebar: custom
 
 ## 站点说明
 
-- 主题基于 [hexo-theme-pure](https://github.com/)，自定义样式
-- 代码块使用 Monokai 配色 + 窗口标题栏风格
-- 左侧栏有网易云播放器，当前曲目：《SICILIANA》
+- 主题基于 hexo-theme-pure，自定义样式
+- 代码块使用 Monokai 配色 + Mac 窗口标题栏风格
+- 本页面整体也套了一层 Mac 窗口容器
 
 ## 联系
 
