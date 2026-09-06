@@ -5,3 +5,6 @@ db.json
 node_modules/
 public/
 .deploy*/
+
+# CI 部署私钥（只上传公钥为 GitHub Deploy key，私钥存 Actions Secret，绝不可入库）
+deploy_key

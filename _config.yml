@@ -13,7 +13,7 @@ timezone:
 
 # URL
 ## If your site is put in a subdirectory, set url as 'http://yoursite.com/child' and root as '/child/'
-url: http://Scofieldsu.github.io
+url: https://Scofieldsu.github.io
 root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:
@@ -96,7 +96,9 @@ theme: pure
 
 # Deployment
 ## Docs: https://hexo.io/docs/deployment.html
+# 本地手动部署（可选；日常发布走 GitHub Actions，push main 即自动构建并推产物仓库）
+# 仓库 SSH 权限由本地 git 凭据提供；CI 不使用此段
 deploy:
   type: git
-  repository: https://github.com/Scofieldsu/Scofieldsu.github.io.git
-  branch:  master
+  repository: git@github.com:Scofieldsu/Scofieldsu.github.io.git
+  branch: master

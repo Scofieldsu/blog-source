@@ -1,0 +1,67 @@
+# 博客自动构建发布 — push main 即生成 Hexo 站点并推送到 Scofieldsu.github.io (master)
+# 前置一次性配置：
+#   1. Scofieldsu.github.io 仓库 Settings → Deploy keys → Add key（选 "Allow write access"），添加 deploy_key.pub 的内容
+#   2. blog-source 仓库 Settings → Secrets and variables → Actions → New repository secret
+#      名称 DEPLOY_KEY，值 = deploy_key 的私钥全文（带 -----BEGIN ... 头尾）
+name: Deploy Hexo Blog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'source/**'
+      - 'themes/**'
+      - '_config.yml'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/deploy.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Hexo clean & generate
+        run: npx hexo clean && npx hexo generate
+
+      - name: Configure git identity
+        run: |
+          git config user.name "hexo-ci"
+          git config user.email "hexo-ci@users.noreply.github.com"
+
+      - name: Deploy to Scofieldsu.github.io (master)
+        run: |
+          set -e
+          mkdir -p ~/.ssh
+          echo "${{ secrets.DEPLOY_KEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          # 部署身份（仅本次 clone/commit/push 生效，不动全局配置）
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes"
+          export GIT_AUTHOR_NAME="hexo-ci" GIT_AUTHOR_EMAIL="hexo-ci@users.noreply.github.com"
+          export GIT_COMMITTER_NAME="hexo-ci" GIT_COMMITTER_EMAIL="hexo-ci@users.noreply.github.com"
+          # 克隆产物仓库（浅克隆），用新产物全量替换站点文件（保留 .git）
+          TARGET_DIR="$(mktemp -d)"
+          git clone --depth 1 git@github.com:Scofieldsu/Scofieldsu.github.io.git "$TARGET_DIR"
+          ( cd "$TARGET_DIR" && find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} + )
+          cp -r "${GITHUB_WORKSPACE}/public/." "$TARGET_DIR/"
+          ( cd "$TARGET_DIR" && git add -A && \
+            if git diff --cached --quiet; then \
+              echo "No changes, skip commit"; \
+            else \
+              git commit -m "Deploy blog from ${GITHUB_SHA}" && git push origin master; \
+            fi )
