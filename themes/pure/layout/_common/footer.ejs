@@ -1,11 +1,1 @@
-<footer class="footer" itemscope itemtype="http://schema.org/WPFooter">
-	<%- partial('_common/social', null, {cache: !config.relative_link}) %>
-    <div class="copyright">
-    	<% if(theme.site.copyright) { %>
-        &copy; <%= date(new Date(), 'YYYY') %> <%= config.author || config.title %>
-        <% } %>
-        <div class="publishby">
-        	<!-- <%= __('copyright.theme_by') %> <a href="https://github.com/cofess" target="_blank"> cofess </a><%= __('copyright.base_on') %> <a href="https://github.com/cofess/hexo-theme-pure" target="_blank">pure</a>. -->
-        </div>
-    </div>
-</footer>
+<!-- 版权 / GitHub 已移入左侧栏（layout/_partial/sidebar-left.ejs），此处不再输出页脚 -->

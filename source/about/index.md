@@ -1,44 +1,41 @@
 ---
-title: 关于我
-description: 个人简介
+title: 关于
+description: 这个博客是什么
 layout: about
 comments: false
 sidebar: custom
 ---
-``` shell
-我不是我
 
-没有作品的作家
+## 这是什么
 
-自己生活的导演
+一个关于**软件测试**的个人博客。
 
-黑暗之中的患者
+不写流水账，不追热点，只沉淀真正踩过的坑、验证过的方案和想清楚的问题。
 
-星火燎原的逐梦者
+## 内容方向
 
-坦荡荡的分享者
+- **自动化测试** —— Playwright / Selenium / Appium，从选型到落地到维护
+- **测试工程化** —— CI 流水线、Flaky 治理、覆盖率、缺陷管理
+- **专项测试** —— 移动端安全、iOS WDA、混沌工程、灰度
+- **方法论** —— 用例设计、测试左移、风险驱动
 
-⌨️行业从业者
+## 写作原则
 
-幻想中的二道贩子
+> 结论先行，代码说话，踩坑必写代价。
 
-贩卖无言的梦与真诚的心
+每篇文章都来自真实项目。观点会更新，但更新的地方会标注时间和原因。
 
-我还是我
-```
+## 站点说明
 
-``` json
-{
-  一句话: 'Scofieldyu'，生于94年，男，本科于2011-2015在厦门的集美大学就读软件工程
+- 主题基于 [hexo-theme-pure](https://github.com/)，自定义样式
+- 代码块使用 Monokai 配色 + 窗口标题栏风格
+- 左侧栏有网易云播放器，当前曲目：《SICILIANA》
 
-  github: 'https://github.com/Scofieldsu',
+## 联系
 
-  blog: 'http://Scofieldsu.github,io',
+- **GitHub**：[Scofieldsu](https://github.com/Scofieldsu)
+- 有问题、有补充，直接开 Issue 或 PR，比邮件高效
 
-  email: 'yuyuan9415@gmail.com',
+---
 
-  interest: ['篮球',‘电影’, '阅读']
-
-}
-
-```
+*记录，分享，认真生活。*

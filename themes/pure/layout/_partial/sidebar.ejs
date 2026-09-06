@@ -1,7 +1,9 @@
 <aside class="sidebar" itemscope itemtype="http://schema.org/WPSideBar">
   <div class="slimContent">
-    <% theme.widgets.forEach(function(widget){ %>
-      <%- partial('_widget/' + widget) %>
-    <% }) %>
+    <% if (page.layout !== 'post' && !page.toc) { %>
+    <%- partial('_widget/board') %>
+    <%- partial('_widget/archive') %>
+    <% } %>
+    <%- partial('_widget/recent_posts') %>
   </div>
 </aside>

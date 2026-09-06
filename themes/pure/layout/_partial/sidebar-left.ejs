@@ -1,0 +1,24 @@
+<div class="slimContent">
+  <%- partial('_partial/player') %>
+  <% if(theme.profile.social.links) { %>
+  <div class="widget">
+    <h3 class="widget-title"><i class="icon icon-user"></i> 关于这个博客</h3>
+    <div class="widget-body">
+      <p class="side-about-text">一个测试自动化与工程质量的小站。写自动化测试、CI 流水线、性能与稳定性工程，也记录一些踩坑和解法。</p>
+      <a class="btn btn-github" href="<%- url_for(theme.profile.social.links.github || '#') %>" target="_blank"><i class="icon icon-github"></i> GitHub</a>
+    </div>
+  </div>
+  <% } %>
+  <%- partial('_widget/category') %>
+  <div class="widget">
+    <h3 class="widget-title"><i class="icon icon-tag"></i> 标签云</h3>
+    <div class="widget-body">
+      <div class="tagcloud">
+        <%- list_tags({show_count: true, style: 'none'}) %>
+      </div>
+    </div>
+  </div>
+  <div class="widget widget-copyright">
+    <div class="copyright-text">&copy; <%= date(new Date(), 'YYYY') %> ScofieldYu · 记录，分享，认真生活</div>
+  </div>
+</div>
