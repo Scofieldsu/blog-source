@@ -50,5 +50,8 @@
   <!-- font-awesome CSS -->
   <!-- <link href="https://cdn.bootcss.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"> -->
   <%- css('css/style') %>
+  <% if (theme.config.skin === 'theme-linear') { %>
+  <link rel="stylesheet" href="<%- url_for('css/theme-linear.css') %>">
+  <% } %>
   <%- partial('_common/plugin') %>
 </head>
