@@ -3,13 +3,14 @@
     <div class="navbar-header">
       <% if(theme.profile && theme.profile.enabled) { %>
       <% var profile = theme.profile; %>
-      <div class="profile-block text-center">
-        <a id="avatar" href="<%= profile.follow %>" target="_blank">
-          <img class="img-circle img-rotate" src="<%= ( profile.gravatar ? gravatar(profile.gravatar, 128) : url_for(profile.avatar)) %>" width="200" height="200">
+      <div class="topbar-profile">
+        <a id="avatar" class="topbar-avatar" href="<%= profile.follow %>" target="_blank">
+          <img class="img-circle img-rotate" src="<%= ( profile.gravatar ? gravatar(profile.gravatar, 128) : url_for(profile.avatar)) %>" width="64" height="64">
         </a>
-        <h2 id="name" class="hidden-xs hidden-sm"><%= profile.author %></h2>
-        <h3 id="title" class="hidden-xs hidden-sm hidden-md"><%= profile.author_title %></h3>
-        <small id="location" class="text-muted hidden-xs hidden-sm"><i class="icon icon-map-marker"></i> <%= profile.location %></small>
+        <div class="topbar-meta">
+          <h2 id="name"><%= profile.author %></h2>
+          <small id="title" class="topbar-motto"><%= profile.author_title %></small>
+        </div>
       </div>
       <% } %>
       <%- partial('_search/index') %>
@@ -35,7 +36,6 @@
         </li>
         <% } %>
       </ul>
-       <!-- <%- partial('_common/social', null, {cache: !config.relative_link}) %> -->
     </nav>
   </div>
 </header>
