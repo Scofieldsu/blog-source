@@ -14,11 +14,16 @@ on:
       - '_config.yml'
       - 'package.json'
       - 'tools/**'
+      - 'scripts/**'
       - 'package-lock.json'
       - '.github/workflows/deploy.yml'
 
 permissions:
   contents: read
+
+# 文章网址里有日期。构建机器默认是 UTC，凌晨发的文章会差一天，所以固定成上海时间
+env:
+  TZ: Asia/Shanghai
 
 jobs:
   build-and-deploy:
