@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-label="名字写着测了，数据却分不出来" fill="none">
+<rect x="0.5" y="0.5" width="959" height="371" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">名字写着测了，数据却分不出来</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">文档：「门槛高的那一档也不一定减得多」。订单 200 元，下面两组数据都想测这条规则</text>
+<rect x="32" y="98" width="436" height="250" rx="12" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="32" y="98" width="436" height="5" rx="2" fill="#b83a2a"/>
+<text x="56" y="136" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#b83a2a" font-weight="700">3 次运行里写的是这种</text>
+<text x="56" y="172" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#2b2722">满 100 减 25</text>
+<text x="56" y="200" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#2b2722">满 200 减 30</text>
+<path d="M56 218L444 218" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="56" y="250" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">按「减得最多」算（对的）</text>
+<text x="444" y="250" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700" text-anchor="end">减 30</text>
+<text x="56" y="282" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">按「门槛最高」算（错的）</text>
+<text x="444" y="282" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700" text-anchor="end">减 30</text>
+<text x="56" y="324" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#b83a2a" font-weight="600">两种算法答案一样，写错了也测不出来</text>
+<rect x="492" y="98" width="436" height="250" rx="12" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="492" y="98" width="436" height="5" rx="2" fill="#3f4d49"/>
+<text x="516" y="136" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#3f4d49" font-weight="700">要这样选数据才行</text>
+<text x="516" y="172" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#2b2722">满 100 减 50</text>
+<text x="516" y="200" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#2b2722">满 200 减 30</text>
+<path d="M516 218L904 218" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="516" y="250" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">按「减得最多」算（对的）</text>
+<text x="904" y="250" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700" text-anchor="end">减 50</text>
+<text x="516" y="282" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">按「门槛最高」算（错的）</text>
+<text x="904" y="282" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#b83a2a" font-weight="700" text-anchor="end">减 30</text>
+<text x="516" y="324" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#3f4d49" font-weight="600">答案不一样，写错了马上就会报错</text>
+</svg>

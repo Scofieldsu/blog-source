@@ -1,9 +1,0 @@
-<article class="post-item">
-  <h2><a href="<%- url_for(post.path) %>"><%= post.title || '（无题）' %></a></h2>
-  <p><%= brief(post) %></p>
-  <div class="info">
-    <time datetime="<%= date_xml(post.date) %>"><%= date(post.date, 'YYYY-MM-DD') %></time>
-    <% post.categories.each(function (c) { %><a href="<%- url_for(c.path) %>"><%= c.name %></a><% }) %>
-    <span><%= min2read(post.content) %> 分钟</span>
-  </div>
-</article>

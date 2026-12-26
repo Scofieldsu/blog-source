@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ config.url | uriencode }}</loc></url>
+  {% for post in posts %}<url><loc>{{ post.permalink | uriencode }}</loc>{% if post.slug %}<lastmod>{{ post.date | formatDate }}</lastmod>{% endif %}</url>
+  {% endfor %}
+</urlset>

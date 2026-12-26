@@ -1,0 +1,17 @@
+<div class="wrap reading">
+  <%- win('projects', 'article list') %>
+    <h1>项目</h1>
+    <%- page.content %>
+    <% (site.data.projects || []).forEach(function (g) { %>
+    <h2 class="year"><%= g.group %></h2>
+    <ul class="projects">
+      <% g.items.forEach(function (p) { var post = p.post && site.posts.findOne({ slug: p.post }); %>
+      <li>
+        <%- art({ title: p.name, art: p.art }) %>
+        <div><a class="name" href="<%- p.url %>"><%= p.title || p.name %></a><p><%= p.text %></p><% if (post) { %><a class="more" href="<%- url_for(post.path) %>">文章：<%= post.title %></a><% } %></div>
+      </li>
+      <% }) %>
+    </ul>
+    <% }) %>
+  <%- winend() %>
+</div>

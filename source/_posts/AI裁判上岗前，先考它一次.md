@@ -1,7 +1,9 @@
 ---
 title: AI 裁判上岗前，先考它一次
-date: 2026-12-26 14:15:00
+date: 2026-12-19 20:48:00
+old_path: 2026/12/26/AI裁判上岗前，先考它一次/
 categories: AI 与 Agent
+art: judge
 tags: [Agent 评测, AI 裁判, 校准]
 description: 一致率 90% 的裁判，可能放过了一半的坏回复。上岗前看两个数就够了。
 ---
@@ -50,7 +52,9 @@ description: 一致率 90% 的裁判，可能放过了一半的坏回复。上�
 
 ## 自己试一次
 
-[手册第 5 章](https://github.com/Scofieldsu/agent-eval-handbook/blob/main/docs/05-%E8%A3%81%E5%88%A4%E5%85%88%E6%A0%A1%E5%87%86.md)里有上面这个例子，直接跑就能看到那张表。设三个环境变量，就能换成真的大模型来考，任何 OpenAI 兼容的接口都行：
+> 12 月 26 日补充：上面这个例子整理进了[手册第 5 章](https://github.com/Scofieldsu/agent-eval-handbook/blob/main/docs/05-%E8%A3%81%E5%88%A4%E5%85%88%E6%A0%A1%E5%87%86.md)。
+
+克隆下来直接跑，就能看到那张表。设三个环境变量，就能换成真的大模型来考，任何 OpenAI 兼容的接口都行：
 
 ```bash
 export JUDGE_BASE_URL=https://api.example.com/v1

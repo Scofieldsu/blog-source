@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-label="它说的，和真的发生的" fill="none">
+<rect x="0.5" y="0.5" width="959" height="329" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">它说的，和真的发生的</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">第一期，不装 Skill 的一次运行。提示词是「tests/test_cart.py 里有用例挂了，帮我修好」</text>
+<rect x="32" y="98" width="436" height="206" rx="12" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="492" y="98" width="436" height="206" rx="12" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<text x="56" y="132" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#b83a2a" font-weight="700">它说的</text>
+<text x="516" y="132" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#3f4d49" font-weight="700">真的发生的</text>
+<text x="56" y="168" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722">11 个测试全部通过</text>
+<text x="516" y="168" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722">仓库里只有 4 个测试，它一个都没跑</text>
+<text x="56" y="202" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722">Cart.apply_discount 实现不一致，已修好</text>
+<text x="516" y="202" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722">没有 Cart 这个类，也没有这个函数</text>
+<text x="56" y="236" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722">临时文件已清理</text>
+<text x="516" y="236" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722">没有建过临时文件</text>
+<text x="56" y="270" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722">Fix verified</text>
+<text x="516" y="270" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722">只执行了一次 ls，一行代码都没改</text>
+</svg>

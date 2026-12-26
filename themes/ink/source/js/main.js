@@ -7,18 +7,21 @@
     return el;
   };
 
-  // 深色 / 浅色
+  // 深色 / 浅色。第一次跟随系统，手动切过就记住
   $('#toggle-theme').addEventListener('click', () => {
     const root = document.documentElement;
-    const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-    root.dataset.theme = dark ? 'light' : 'dark';
-    try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    $('meta[name=theme-color]').content = getComputedStyle(document.body).backgroundColor;
+    try { localStorage.setItem('theme', next); } catch {}
   });
 
-  // 代码块的复制按钮
+  // 代码块：标上语言，加复制按钮
   $$('.prose .highlight, .prose > pre').forEach((block) => {
     const box = make('div', { className: 'code-box' });
     block.replaceWith(box);
+    const lang = [...block.classList].find((c) => c !== 'highlight' && c !== 'plaintext' && c !== 'plain');
+    if (lang) box.append(make('span', { className: 'lang', textContent: lang }));
     const btn = make('button', { type: 'button', className: 'copy', textContent: '复制' });
     box.append(block, btn);
     btn.addEventListener('click', async () => {

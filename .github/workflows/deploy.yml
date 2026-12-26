@@ -17,6 +17,9 @@ on:
       - 'scripts/**'
       - 'package-lock.json'
       - '.github/workflows/deploy.yml'
+  schedule:
+    - cron: '10 12 * * *'   # 每天上海时间 20:10，把到了日期的文章发出去
+  workflow_dispatch:
 
 permissions:
   contents: read

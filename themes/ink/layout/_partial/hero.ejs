@@ -1,0 +1,20 @@
+<header class="hero">
+  <%- partial('_partial/hills') %>
+  <svg class="birds" viewBox="0 0 80 40" aria-hidden="true"><path d="M4 30q8-8 16 0 8-8 16 0M52 8q6-6 12 0 6-6 12 0"/></svg>
+  <div class="hero-in">
+    <div class="hero-text">
+      <p class="eyebrow"><%= theme.hero.eyebrow %></p>
+      <h1 class="on-light"><%= config.title %></h1>
+      <p class="h1 on-dark" role="heading" aria-level="1"><%= theme.hero.question[0] %><br><em><%= theme.hero.question[1] %></em></p>
+      <p class="lead"><%= theme.hero.text %></p>
+    </div>
+    <div class="motto on-light" aria-hidden="true"><% theme.hero.motto.forEach(function (m) { %><span><%= m %></span><% }) %><b>Yu</b></div>
+    <div class="on-dark hero-term">
+      <%- win('zsh', 'term') %>
+        <p><b>$</b> <%= theme.hero.terminal.command %></p>
+        <% theme.hero.terminal.lines.forEach(function (l) { %><p><span><%= l[0] %></span><i<%- l[3] ? ' class="bad"' : '' %>><%= l[1] %></i><span><%= l[2] %></span></p><% }) %>
+        <p><b>$</b> <u></u></p>
+      <%- winend() %>
+    </div>
+  </div>
+</header>

@@ -11,10 +11,9 @@
 <title><%= full %></title>
 <%- open_graph({ title: title || config.title, description: desc, image: page.cover ? full_url_for(page.cover) : full_url_for(theme.avatar), twitter_card: 'summary' }) %>
 <meta name="description" content="<%= desc %>">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f1eadc">
 <link rel="canonical" href="<%- full_url_for(page.path || '').replace(/index\.html$/, '') %>">
 <link rel="alternate" href="<%- url_for(theme.rss) %>" title="<%= config.title %>" type="application/atom+xml">
 <link rel="icon" href="<%- url_for(theme.favicon) %>">
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>(function(d){var t;try{t=localStorage.getItem('theme')}catch(e){}t=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.documentElement.dataset.theme=t;if(t==='dark')d.querySelector('meta[name=theme-color]').content='#0c0e15'})(document)</script>
 <link rel="stylesheet" href="<%- url_for('css/main.css') %>">

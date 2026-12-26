@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
 <head>
 <%- partial('_partial/head') %>
 </head>
-<body>
+<% var front = is_home() && page.current === 1; %>
+<body class="<%= front ? 'front' : 'inner' %>">
 <a class="skip" href="#main">跳到正文</a>
 <%- partial('_partial/header') %>
+<% if (front) { %><%- partial('_partial/hero') %><% } else { %><div class="wallpaper" aria-hidden="true"><%- partial('_partial/hills') %></div><% } %>
 <main id="main">
 <%- body %>
 </main>

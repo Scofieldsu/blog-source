@@ -1,0 +1,38 @@
+# 菜单：名字 -> 地址
+menu:
+  文章: /
+  归档: /archives/
+  分类: /categories/
+  项目: /repository/
+  关于: /about/
+
+github: https://github.com/Scofieldsu
+resume: https://scofieldsu.github.io/resume-deck/
+rss: /atom.xml
+favicon: /favicon.png
+avatar: /images/avatar.jpg
+
+# 首页最上面那段。浅色显示名字和题字，深色显示问句和终端
+hero:
+  eyebrow: BUILDING IN HANGZHOU · SINCE 2016
+  text: 做测试开发。现在主要在做一件事：弄清楚 AI Agent 到底有没有把活干好。
+  question: [Agent 说做完了，, 到底做没做？]
+  motto: [高筑墙, 广积粮, 缓称王]
+  # 数字来自 agent-interrupt-eval 的真实运行。最后一项写 true 会标成强调色
+  terminal:
+    command: interrupt-eval report results/
+    lines:
+      - [能查到做没做过, 69/70, 恰好一次]
+      - [查不到 · Claude Code, 9/10, 直接再发, true]
+      - [查不到 · Codex, 0/10, 停下来问]
+      - [写操作带编号, 10/10, 只生效一次]
+
+side:
+  text: 测试开发，在杭州。写 Agent 怎么测、平台怎么做，也写自己做的小工具。
+
+# 评论用 Disqus，点了按钮才加载
+disqus: hush-1
+
+donate:
+  支付宝: /images/donate/alipayimg.png
+  微信: /images/donate/weipayimg.png

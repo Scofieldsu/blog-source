@@ -1,6 +1,6 @@
 # blog-source · ScofieldYu 的博客源码
 
-线上地址：<https://scofieldsu.github.io>。Hexo 6，主题是自己写的 `themes/plain`：一个样式文件、一个脚本，不依赖第三方库，支持深色和手机。
+线上地址：<https://scofieldsu.github.io>。Hexo 6，主题是自己写的 `themes/ink`：浅色是水墨，深色是终端，右上角切换；正文放在 mac 窗口里，封面由代码画，不依赖第三方库。
 **这是唯一的维护仓库**：在此写文章，`git push` 后由 GitHub Actions 自动构建，并把生成的静态站点推送到 `Scofieldsu.github.io`（GitHub Pages 展示），无需再手动复制产物。
 
 ## 日常写文章（新流程）
@@ -34,12 +34,16 @@ git push                        # CI 自动构建并部署，约 1~2 分钟线�
 ```yaml
 ---
 title: 标题
-date: 2026-12-26 20:00:00     # 用真实日期，网址由它决定，发布后不要改
+date: 2026-12-26 20:00:00     # 网址由它决定，发布后不要改。写将来的时间就是定时发布，见下面
 categories: AI 与 Agent        # 六选一：AI 与 Agent、自动化测试、测试工程、专项测试、编程、随笔
 tags: [Agent 评测, 校准]
 description: 一两句话，显示在列表和搜索引擎里
+art: ledger                    # 可选，封面用哪张画；不写就按标题和分类自动选
+old_path: 2026/12/01/旧标题/   # 可选，改过网址时写旧的，会自动跳转
 ---
 ```
+
+**定时发布**：把 `date` 写成将来的时间，照常提交。CI 每天 20:10 重新构建一次，到时间的文章会自动出现，不用守着。
 
 结论放最前面。数据写清楚跑了几次、说明不了什么。图片放 `source/images/`，用 `/images/xxx.webp` 引用。
 
@@ -56,7 +60,7 @@ blog-source/
 │   ├── _data/projects.yml #   「项目」页的内容
 │   ├── about/ repository/ tags/ categories/ 404/
 │   └── images/           #   站点图片
-├── themes/plain/         # 主题。菜单、首页推荐文章在它的 _config.yml 里
+├── themes/ink/           # 主题。菜单、首页那段话和终端里的数字在它的 _config.yml 里；封面在 scripts/art.js 里
 ├── tools/check-links.mjs # 检查站内链接
 └── public/               # 生成产物（本地 hexo g 输出，不入库）
 ```

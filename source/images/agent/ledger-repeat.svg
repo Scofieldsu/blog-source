@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="会动手的 Agent，要看「每次都对」" fill="none">
+<rect x="0.5" y="0.5" width="959" height="439" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">会动手的 Agent，要看「每次都对」</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">左：连续 k 次全对的概率。右：跑出来全对，真实通过率可能在哪</text>
+<path d="M84 372L464 372" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="74" y="377" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="end">0%</text>
+<path d="M84 308L464 308" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="74" y="313" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="end">25%</text>
+<path d="M84 244L464 244" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="74" y="249" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="end">50%</text>
+<path d="M84 180L464 180" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="74" y="185" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="end">75%</text>
+<path d="M84 116L464 116" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="74" y="121" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="end">100%</text>
+<text x="84" y="398" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">1</text>
+<text x="168.444" y="398" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">3</text>
+<text x="252.889" y="398" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">5</text>
+<text x="464" y="398" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">10</text>
+<text x="274" y="422" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">连续几次</text>
+<path d="M84.0 118.6L126.2 121.1L168.4 123.6L210.7 126.1L252.9 128.5L295.1 131.0L337.3 133.4L379.6 135.8L421.8 138.1L464.0 140.5" stroke="#3f4d49" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="252.889" cy="128.547" r="5" fill="#3f4d49"/>
+<text x="258.889" y="116.547" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#3f4d49" font-weight="700">单次 99% → 95.1%</text>
+<path d="M84.0 141.6L126.2 164.6L168.4 185.4L210.7 204.0L252.9 220.8L295.1 236.0L337.3 249.6L379.6 261.8L421.8 272.8L464.0 282.7" stroke="#c2a15c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="252.889" cy="220.835" r="5" fill="#c2a15c"/>
+<text x="258.889" y="208.835" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#c2a15c" font-weight="700">单次 90% → 59.0%</text>
+<path d="M84.0 180.0L126.2 228.0L168.4 264.0L210.7 291.0L252.9 311.2L295.1 326.4L337.3 337.8L379.6 346.4L421.8 352.8L464.0 357.6" stroke="#b83a2a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="252.889" cy="311.25" r="5" fill="#b83a2a"/>
+<text x="258.889" y="299.25" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#b83a2a" font-weight="700">单次 75% → 23.7%</text>
+<path d="M504 104L504 408" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M616 124L616 362" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="616" y="388" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">0%</text>
+<path d="M761 124L761 362" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="761" y="388" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">50%</text>
+<path d="M906 124L906 362" stroke="#ddd0b6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="906" y="388" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#6d6354" text-anchor="middle">100%</text>
+<text x="600" y="154" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="17" fill="#2b2722" font-weight="700" text-anchor="end">1/1</text>
+<rect x="675.898" y="139" width="230.102" height="18" rx="9" fill="#b83a2a"/>
+<text x="685.898" y="154" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="14.5" fill="#fffdf8" font-weight="600">21%</text>
+<text x="600" y="212" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="17" fill="#2b2722" font-weight="700" text-anchor="end">5/5</text>
+<rect x="779.997" y="197" width="126.003" height="18" rx="9" fill="#b83a2a"/>
+<text x="771.997" y="212" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#6d6354" text-anchor="end">57%</text>
+<text x="600" y="270" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="17" fill="#2b2722" font-weight="700" text-anchor="end">20/20</text>
+<rect x="859.272" y="255" width="46.7277" height="18" rx="9" fill="#3f4d49"/>
+<text x="851.272" y="270" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#6d6354" text-anchor="end">84%</text>
+<text x="600" y="328" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="17" fill="#2b2722" font-weight="700" text-anchor="end">100/100</text>
+<rect x="895.272" y="313" width="10.7285" height="18" rx="9" fill="#3f4d49"/>
+<text x="887.272" y="328" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#6d6354" text-anchor="end">96%</text>
+</svg>

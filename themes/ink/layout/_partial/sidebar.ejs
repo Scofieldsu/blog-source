@@ -1,0 +1,11 @@
+<aside class="side" aria-label="关于这个博客">
+  <%- win('about.md', 'me') %>
+    <a href="<%- url_for('/about/') %>"><img src="<%- url_for(theme.avatar) %>" alt="头像" width="86" height="86"></a>
+    <b><%= config.author %> <%= config.title %></b>
+    <p><%= theme.side.text %></p>
+    <dl><div><dt>文章</dt><dd><%= site.posts.length %></dd></div><div><dt>分类</dt><dd><%= site.categories.length %></dd></div><div><dt>写了</dt><dd><%= date(new Date(), 'YYYY') - 2015 %> 年</dd></div></dl>
+    <p class="links"><a href="<%- theme.github %>">GitHub</a><a href="<%- url_for(theme.rss) %>">RSS</a><a href="<%- theme.resume %>">简历</a></p>
+  <%- winend() %>
+  <nav class="box" aria-label="分类"><h2>分类</h2><% site.categories.sort('-length').each(function (c) { %><a href="<%- url_for(c.path) %>"><span><%= c.name %></span><small><%= c.length %></small></a><% }) %></nav>
+  <nav class="box" aria-label="项目"><h2>项目</h2><% (site.data.projects || []).forEach(function (g) { g.items.forEach(function (p) { %><a href="<%- p.url %>"><span><%= p.title || p.name %></span><small aria-hidden="true">↗</small></a><% }) }) %></nav>
+</aside>

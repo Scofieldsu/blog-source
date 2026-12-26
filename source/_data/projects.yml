@@ -1,33 +1,47 @@
 - group: AI Agent 评测
   items:
     - name: agent-interrupt-eval
+      title: Agent 中断恢复评测
+      art: interrupt
       url: https://github.com/Scofieldsu/agent-interrupt-eval
-      text: Agent 发消息发到一半被打断，会不会再发一遍。真实的 Claude Code 和 Codex，跑了 80 次。
+      text: Agent 做到一半被打断，说「继续」会不会再做一遍。发消息、退款、写文件，真实的 Claude Code 和 Codex 跑了 140 次。
       post: Agent被打断以后会不会把同一件事再做一遍
     - name: skill-eval-reports
+      title: Skill 实测报告
+      art: compare
       url: https://github.com/Scofieldsu/skill-eval-reports
-      text: 热门 Skill 实测。装和不装各跑几遍，隐藏测试判分，花费也算上。
+      text: 四个热门 Skill，装和不装一共跑了 72 次。隐藏测试判分，花费也算上，还教你测自己的 Skill。
       post: 装了热门Skill，Agent真的变强了吗
     - name: agent-eval-handbook
+      title: Agent 评测实战手册
+      art: ledger
       url: https://github.com/Scofieldsu/agent-eval-handbook
-      text: 中文 Agent 评测手册。七章，每章一个不用 API key 就能跑的例子。
+      text: 九章中文手册，每章有例子、图和练习。带一个拷走就能用的起步工程，和红线、用例、周报模板。
       post: 测Agent先看账本再听它说
 - group: 测试平台
   items:
     - name: at-web
+      title: AT Web
+      art: platform
       url: https://github.com/Scofieldsu/at-web
       text: 自动化测试平台框架，25 个页面，执行引擎可以替换。带一个真的 Agent 评测引擎。
       post: 给测试平台接上Agent评测
     - name: at-web-theme-kit
+      title: AT Web 主题包
+      art: layers
       url: https://github.com/Scofieldsu/at-web-theme-kit
       text: at-web 的四套主题和设计规范，可以单独拿去用。
 - group: 小工具和小游戏
   items:
     - name: mengzhua-cards
+      title: 萌爪卡盒
+      art: cards
       url: https://github.com/Scofieldsu/mengzhua-cards
       text: 萌爪卡盒，动物卡片盲盒安卓单机游戏，和 AI 一起做的。
       post: 和AI一起做完一个安卓小游戏
     - name: tiny-sticky
+      title: Tiny Sticky
+      art: sticky
       url: https://github.com/Scofieldsu/tiny-sticky
       text: 贴在共用 Windows 机器桌面上的服务便利贴，哪个端口没起来一眼看到。
       post: 给AI一个能自己看结果的办法

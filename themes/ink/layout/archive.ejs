@@ -1,0 +1,7 @@
+<div class="wrap reading">
+  <%- win('archives', 'article list') %>
+    <h1><%= page.year ? page.year + ' 年' + (page.month ? ' ' + page.month + ' 月' : '') : '归档' %><small><%= page.year ? page.posts.length : site.posts.length %> 篇</small></h1>
+    <%- partial('_partial/post-years', { posts: page.posts }) %>
+    <%- partial('_partial/pager') %>
+  <%- winend() %>
+</div>

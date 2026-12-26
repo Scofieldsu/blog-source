@@ -1,0 +1,9 @@
+<div class="wrap cols">
+  <div>
+    <div class="grid">
+      <% page.posts.each(function (post, i) { %><%- partial('_partial/card', { post: post, big: i === 0 }) %><% }) %>
+    </div>
+    <%- partial('_partial/pager') %>
+  </div>
+  <%- partial('_partial/sidebar') %>
+</div>
