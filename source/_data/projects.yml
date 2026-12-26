@@ -16,7 +16,7 @@
       title: Agent 评测实战手册
       art: ledger
       url: https://github.com/Scofieldsu/agent-eval-handbook
-      text: 九章中文手册，每章有例子、图和练习。带一个拷走就能用的起步工程，和红线、用例、周报模板。
+      text: 九章中文手册，方法都配了能跑的例子和练习。带一个拷走就能用的起步工程，和红线、用例、周报模板。
       post: 测Agent先看账本再听它说
 - group: 测试平台
   items:

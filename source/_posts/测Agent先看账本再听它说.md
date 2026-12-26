@@ -84,4 +84,4 @@ Agent 每次不一样，跑一次的结论不能信。
 
 第一周不用搭平台，一个文件夹、一个脚本就够。先去真环境里核对最近「做完」的三个功能，经常会有意外发现。
 
-这六条都写进了 [Agent 评测实战手册](https://github.com/Scofieldsu/agent-eval-handbook)：每章有能直接跑的例子和练习，还有一个可以拷走改的起步工程，红线、用例、周报的模板也在里面。只用 Python 标准库，不需要 API key。
+这六条都写进了 [Agent 评测实战手册](https://github.com/Scofieldsu/agent-eval-handbook)：每条都有能直接跑的例子和练习，还有一个可以拷走改的起步工程，红线、用例、周报的模板也在里面。只用 Python 标准库，不需要 API key。
