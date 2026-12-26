@@ -1,7 +1,7 @@
 ---
 title: When you are old
 date: 2016-07-15 01:46:58
-categories: 分享
+categories: 随笔
 tags: 诗词文章
 ---
 ```

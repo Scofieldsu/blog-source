@@ -1,7 +1,7 @@
 ---
 title: PC 端 UI 自动化：pywinauto 控件树实战笔记
 date: 2023-02-18 20:10:00
-categories: PC端自动化
+categories: 自动化测试
 tags: [pywinauto, 桌面自动化, Windows]
 ---
 

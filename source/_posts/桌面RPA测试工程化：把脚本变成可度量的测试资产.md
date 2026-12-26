@@ -1,7 +1,7 @@
 ---
 title: 桌面 RPA 测试工程化：把脚本变成可度量的测试资产
 date: 2024-09-12 20:00:00
-categories: RPA
+categories: 自动化测试
 tags: [RPA, 工程化, 桌面自动化]
 ---
 

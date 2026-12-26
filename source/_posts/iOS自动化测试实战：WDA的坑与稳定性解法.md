@@ -1,7 +1,7 @@
 ---
 title: iOS 自动化测试实战：WDA 的坑与稳定性解法
 date: 2024-02-18 20:00:00
-categories: iOS测试
+categories: 自动化测试
 tags: [iOS, WebDriverAgent, XCUITest]
 ---
 

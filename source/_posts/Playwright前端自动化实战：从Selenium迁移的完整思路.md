@@ -1,7 +1,7 @@
 ---
 title: Playwright 前端自动化实战：从 Selenium 迁移的完整思路
 date: 2023-03-15 20:00:00
-categories: Web自动化
+categories: 自动化测试
 tags: [Playwright, 前端测试, Python]
 ---
 

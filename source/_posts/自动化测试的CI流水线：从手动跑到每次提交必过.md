@@ -1,7 +1,7 @@
 ---
 title: 自动化测试的 CI 流水线：从"手动跑"到"每次提交必过"
 date: 2022-09-10 20:00:00
-categories: 持续集成
+categories: 测试工程
 tags: [CI, Jenkins, pytest]
 ---
 

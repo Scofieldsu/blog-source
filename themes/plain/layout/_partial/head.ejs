@@ -1,0 +1,20 @@
+<%
+  var title = page.title;
+  if (is_archive()) title = page.year ? page.year + ' 年' + (page.month ? ' ' + page.month + ' 月' : '') + '的文章' : '归档';
+  if (is_category()) title = '分类：' + page.category;
+  if (is_tag()) title = '标签：' + page.tag;
+  var full = title ? title + ' | ' + config.title : config.title + '：' + config.subtitle;
+  var desc = is_post() || page.description ? brief(page, 120) : config.description;
+%>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%= full %></title>
+<%- open_graph({ title: title || config.title, description: desc, image: page.cover ? full_url_for(page.cover) : full_url_for(theme.avatar), twitter_card: 'summary' }) %>
+<meta name="description" content="<%= desc %>">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="<%- full_url_for(page.path || '').replace(/index\.html$/, '') %>">
+<link rel="alternate" href="<%- url_for(theme.rss) %>" title="<%= config.title %>" type="application/atom+xml">
+<link rel="icon" href="<%- url_for(theme.favicon) %>">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="<%- url_for('css/main.css') %>">

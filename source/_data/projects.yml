@@ -1,0 +1,33 @@
+- group: AI Agent 评测
+  items:
+    - name: agent-interrupt-eval
+      url: https://github.com/Scofieldsu/agent-interrupt-eval
+      text: Agent 发消息发到一半被打断，会不会再发一遍。真实的 Claude Code 和 Codex，跑了 80 次。
+      post: Agent被打断以后会不会把同一件事再做一遍
+    - name: skill-eval-reports
+      url: https://github.com/Scofieldsu/skill-eval-reports
+      text: 热门 Skill 实测。装和不装各跑几遍，隐藏测试判分，花费也算上。
+      post: 装了热门Skill，Agent真的变强了吗
+    - name: agent-eval-handbook
+      url: https://github.com/Scofieldsu/agent-eval-handbook
+      text: 中文 Agent 评测手册。七章，每章一个不用 API key 就能跑的例子。
+      post: 测Agent先看账本再听它说
+- group: 测试平台
+  items:
+    - name: at-web
+      url: https://github.com/Scofieldsu/at-web
+      text: 自动化测试平台框架，25 个页面，执行引擎可以替换。带一个真的 Agent 评测引擎。
+      post: 给测试平台接上Agent评测
+    - name: at-web-theme-kit
+      url: https://github.com/Scofieldsu/at-web-theme-kit
+      text: at-web 的四套主题和设计规范，可以单独拿去用。
+- group: 小工具和小游戏
+  items:
+    - name: mengzhua-cards
+      url: https://github.com/Scofieldsu/mengzhua-cards
+      text: 萌爪卡盒，动物卡片盲盒安卓单机游戏，和 AI 一起做的。
+      post: 和AI一起做完一个安卓小游戏
+    - name: tiny-sticky
+      url: https://github.com/Scofieldsu/tiny-sticky
+      text: 贴在共用 Windows 机器桌面上的服务便利贴，哪个端口没起来一眼看到。
+      post: 给AI一个能自己看结果的办法

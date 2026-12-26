@@ -70,7 +70,7 @@ Docker 客户端和守护进程之间通过 socket 或者 RESTful API 进行通�
 
 - 命令： docker run -d -p 8989:80 alexwhen/docker-2048
 
-![2048](https://raw.githubusercontent.com/Scofieldsu/Image_hosting/master/blog/2048.png)
+![2048](/images/2048.png)
 
 ### docker运行gitlab
 
@@ -81,7 +81,7 @@ Docker 客户端和守护进程之间通过 socket 或者 RESTful API 进行通�
 
   ```
 
-![gitlab](https://github.com/Scofieldsu/blog-source/blob/main/source/images/gitlab.png?raw=true)
+![gitlab](/images/gitlab.png)
 
 ### docker运行rancher
 
@@ -89,9 +89,9 @@ Docker 客户端和守护进程之间通过 socket 或者 RESTful API 进行通�
 
 - 命令： docker run -d --restart=unless-stopped -p 8989:80 -p 443:443 rancher/rancher:stable
 
-![rancher-1](https://github.com/Scofieldsu/blog-source/blob/main/source/images/rancher-1.png?raw=true)
-![rancher-2](https://github.com/Scofieldsu/blog-source/blob/main/source/images/rancher-2.png?raw=true)
-![rancher-3](https://github.com/Scofieldsu/blog-source/blob/main/source/images/rancher-3.png?raw=true)
+![rancher-1](/images/rancher-1.png)
+![rancher-2](/images/rancher-2.png)
+![rancher-3](/images/rancher-3.png)
 
 ---
 

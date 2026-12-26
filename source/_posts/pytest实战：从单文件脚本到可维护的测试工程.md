@@ -1,7 +1,7 @@
 ---
 title: pytest 实战：从单文件脚本到可维护的测试工程
 date: 2022-07-20 21:00:00
-categories: 后端开发
+categories: 自动化测试
 tags: [pytest, Python, 测试工程]
 ---
 

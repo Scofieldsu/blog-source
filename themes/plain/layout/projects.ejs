@@ -1,0 +1,12 @@
+<div class="wrap">
+  <h1 class="page-title">项目</h1>
+  <%- page.content %>
+  <% (site.data.projects || []).forEach(function (g) { %>
+  <h2 class="year"><%= g.group %></h2>
+  <ul class="projects">
+    <% g.items.forEach(function (p) { %>
+    <li><a href="<%- p.url %>"><b><%= p.name %></b><span><%= p.text %></span></a><% if (p.post) { var post = site.posts.findOne({ slug: p.post }); if (post) { %><a class="more" href="<%- url_for(post.path) %>">相关文章：<%= post.title %></a><% } } %></li>
+    <% }) %>
+  </ul>
+  <% }) %>
+</div>

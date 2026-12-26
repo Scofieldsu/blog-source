@@ -1,6 +1,6 @@
-# blog-source · Scofieldyu 的博客源码仓库
+# blog-source · ScofieldYu 的博客源码
 
-Hexo 6 + `pure` 主题（已内置在 `themes/pure`）。
+线上地址：<https://scofieldsu.github.io>。Hexo 6，主题是自己写的 `themes/plain`：一个样式文件、一个脚本，不依赖第三方库，支持深色和手机。
 **这是唯一的维护仓库**：在此写文章，`git push` 后由 GitHub Actions 自动构建，并把生成的静态站点推送到 `Scofieldsu.github.io`（GitHub Pages 展示），无需再手动复制产物。
 
 ## 日常写文章（新流程）
@@ -12,6 +12,7 @@ npx hexo new "文章标题"          # 脚手架生成 source/_posts/<标题>.md
 
 # 2. 本地预览（可选）
 npx hexo server                 # http://localhost:4000
+npx hexo generate && node tools/check-links.mjs   # 检查站内链接，CI 里也会跑
 
 # 3. 发布 —— 只需一步 push
 git add .
@@ -19,7 +20,7 @@ git commit -m "post: 文章标题"
 git push                        # CI 自动构建并部署，约 1~2 分钟线上生效
 ```
 
-发布链路：`push main` → GitHub Actions（`.github/workflows/deploy.yml`）→ `npm ci` + `hexo generate` → 用新产物全量替换 `Scofieldsu.github.io` 的 master → GitHub Pages 更新。
+发布链路：`push main` → GitHub Actions（`.github/workflows/deploy.yml`）→ `npm ci` + `hexo generate` + 检查站内链接 → 用新产物全量替换 `Scofieldsu.github.io` 的 master → GitHub Pages 更新。
 
 ## 一次性配置（已完成的，换机/重建时参考）
 
@@ -27,6 +28,20 @@ git push                        # CI 自动构建并部署，约 1~2 分钟线�
 2. 本仓库 → **Settings → Secrets and variables → Actions → New repository secret**，名称 `DEPLOY_KEY`，值为 `deploy_key` 私钥文件**全文**（含 `-----BEGIN OPENSSH PRIVATE KEY-----` 头尾）。
 
 > `deploy_key` 私钥已被 `.gitignore` 排除，绝不入库；CI 只用 `GITHUB_WORKSPACE` 内的 `deploy_key.pub` 对应私钥（Secret 注入）推产物仓库。
+
+## 写文章的约定
+
+```yaml
+---
+title: 标题
+date: 2026-12-26 20:00:00     # 用真实日期，网址由它决定，发布后不要改
+categories: AI 与 Agent        # 六选一：AI 与 Agent、自动化测试、测试工程、专项测试、编程、随笔
+tags: [Agent 评测, 校准]
+description: 一两句话，显示在列表和搜索引擎里
+---
+```
+
+结论放最前面。数据写清楚跑了几次、说明不了什么。图片放 `source/images/`，用 `/images/xxx.webp` 引用。
 
 ## 目录结构
 
@@ -37,10 +52,12 @@ blog-source/
 ├── .github/workflows/    # CI 自动构建发布（deploy.yml）
 ├── scaffolds/            # hexo new 的文章模板
 ├── source/               # ★ 文章与静态页（都在这里写）
-│   ├── _posts/           #   博客文章（38 篇）
-│   ├── about/ books/ links/ movies/ repository/ tags/ categories/
+│   ├── _posts/           #   博客文章
+│   ├── _data/projects.yml #   「项目」页的内容
+│   ├── about/ repository/ tags/ categories/ 404/
 │   └── images/           #   站点图片
-├── themes/pure/          # 主题（vendored 进仓库，非 submodule）
+├── themes/plain/         # 主题。菜单、首页推荐文章在它的 _config.yml 里
+├── tools/check-links.mjs # 检查站内链接
 └── public/               # 生成产物（本地 hexo g 输出，不入库）
 ```
 

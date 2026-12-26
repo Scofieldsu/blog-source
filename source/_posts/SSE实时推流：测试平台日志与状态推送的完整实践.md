@@ -1,7 +1,7 @@
 ---
 title: SSE 实时推流：测试平台日志与状态推送的完整实践
 date: 2025-11-06 20:40:00
-categories: 后端开发
+categories: 编程
 tags: [SSE, Flask, 实时推送]
 ---
 

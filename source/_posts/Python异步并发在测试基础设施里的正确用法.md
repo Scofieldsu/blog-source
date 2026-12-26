@@ -1,7 +1,7 @@
 ---
 title: Python 异步并发在测试基础设施里的正确用法
 date: 2025-08-10 20:10:00
-categories: 后端开发
+categories: 编程
 tags: [asyncio, 并发, Python]
 ---
 

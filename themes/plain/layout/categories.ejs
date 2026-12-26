@@ -1,0 +1,10 @@
+<div class="wrap">
+  <h1 class="page-title">分类</h1>
+  <ul class="cats">
+  <% site.categories.sort('-length').each(function (c) { %>
+    <li><a href="<%- url_for(c.path) %>"><b><%= c.name %></b><small><%= c.length %> 篇</small></a></li>
+  <% }) %>
+  </ul>
+  <h2 class="year">标签</h2>
+  <p class="tags"><% site.tags.sort('-length').each(function (t) { if (t.length) { %><a href="<%- url_for(t.path) %>">#<%= t.name %><% if (t.length > 1) { %> <small><%= t.length %></small><% } %></a><% } }) %></p>
+</div>

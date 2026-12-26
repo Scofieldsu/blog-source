@@ -1,7 +1,7 @@
 ---
 title: App 自动化测试实战：定位策略与稳定性三板斧
 date: 2022-03-15 20:30:00
-categories: App自动化测试
+categories: 自动化测试
 tags: [Appium, 定位策略, 稳定性]
 ---
 

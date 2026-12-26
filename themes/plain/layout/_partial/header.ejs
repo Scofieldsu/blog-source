@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="<%- url_for('/') %>"><%= config.title %></a>
+    <nav aria-label="主菜单">
+      <% var here = '/' + (page.path || '').replace(/index\.html$/, ''); %>
+      <% for (var name in theme.menu) { var to = theme.menu[name]; var on = to === '/' ? (is_home() || is_post()) : here.indexOf(to) === 0; %>
+      <a href="<%- url_for(to) %>"<%- on ? ' class="on"' : '' %>><%= name %></a>
+      <% } %>
+    </nav>
+    <div class="tools">
+      <button type="button" id="open-search" aria-label="搜索" title="搜索（按 / 键）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+      <button type="button" id="toggle-theme" aria-label="切换深色和浅色" title="切换深色和浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,4 @@
+<% var year = null; posts.each(function (post) { var y = date(post.date, 'YYYY'); %>
+<% if (y !== year) { %><% if (year) { %></ul><% } %><h2 class="year"><%= y %></h2><ul class="rows"><% year = y; } %>
+<li><time datetime="<%= date_xml(post.date) %>"><%= date(post.date, 'MM-DD') %></time><a href="<%- url_for(post.path) %>"><%= post.title || '（无题）' %></a></li>
+<% }) %><% if (year) { %></ul><% } %>

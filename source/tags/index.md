@@ -1,5 +1,5 @@
 ---
 title: 标签
-layout: tags
+layout: categories
 comments: false
 ---

@@ -1,7 +1,7 @@
 ---
 title: Flask 测试平台后端架构：模块注册、配置与运行时上下文
 date: 2023-06-12 21:30:00
-categories: 后端开发
+categories: 编程
 tags: [Flask, 架构, Python]
 ---
 

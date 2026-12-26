@@ -1,7 +1,7 @@
 ---
 title: Locust 性能测试实战：从脚本到可复现的压测报告
 date: 2024-06-15 20:40:00
-categories: 性能测试
+categories: 专项测试
 tags: [Locust, 性能测试, Python]
 ---
 

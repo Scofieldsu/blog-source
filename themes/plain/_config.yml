@@ -1,0 +1,30 @@
+# 菜单：名字 -> 地址
+menu:
+  文章: /
+  归档: /archives/
+  分类: /categories/
+  项目: /repository/
+  关于: /about/
+
+github: https://github.com/Scofieldsu
+rss: /atom.xml
+favicon: /favicon.png
+avatar: /images/avatar.jpg
+
+# 首页最上面那段
+hero:
+  title: 你好，我是俞元
+  text: 做测试开发，现在主要在做一件事：弄清楚 AI Agent 到底有没有把活干好。这里写评测方法、真实数据，和我自己做的小工具。
+
+# 首页的「先读这几篇」，写文章的文件名（不带 .md）
+featured:
+  - Agent被打断以后会不会把同一件事再做一遍
+  - 测Agent先看账本再听它说
+  - 装了热门Skill，Agent真的变强了吗
+
+# 评论用 Disqus，点了按钮才加载
+disqus: hush-1
+
+donate:
+  支付宝: /images/donate/alipayimg.png
+  微信: /images/donate/weipayimg.png

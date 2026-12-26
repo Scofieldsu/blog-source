@@ -48,7 +48,7 @@ jenkins可以很好的支持各种语言（比如：java, c#, php等）的项目
     /var/lib/jenkins/secrets/initialAdminPassword
 
 
-![jenkins](https://github.com/Scofieldsu/blog-source/blob/main/source/images/jenkins.png?raw=true)
+![jenkins](/images/jenkins.png)
 
 ---
 

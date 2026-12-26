@@ -1,7 +1,10 @@
 ---
-title: 404 Not Found：该页无法显示
+title: 没有这个页面
+layout: page
 toc: false
 comments: false
-permalink: /404
+permalink: /404.html
 ---
-<script type="text/javascript" src="http://www.qq.com/404/search_children.js" charset="utf-8" homePageUrl="http://blog.cofess.com" homePageName="回到我的主页"></script>
+地址可能写错了，或者文章改了名字。
+
+可以去[归档](/archives/)里找，也可以按 `/` 键搜索。
