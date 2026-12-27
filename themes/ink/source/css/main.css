@@ -1,22 +1,22 @@
-/* 颜色只在这里定义。浅色是水墨，深色是终端。
-   data-theme 由 head 里的一行脚本设好：第一次跟随系统，手动切过就用上次的。 */
+/* 颜色只在这里定义。浅色是黑白灰的水墨，深色是终端。
+   默认深色；手动切过的，由 head 里的一行脚本换成上次的。 */
 :root {
   color-scheme: light;
-  --bg: #f1eadc;
-  --head: #eae2d4;
-  --win: #fffdf8;
-  --bar: #f3ecde;
-  --card: #fffdf8;
-  --soft-bg: #f6f0e3;
-  --text: #2b2722;
-  --muted: #6d6354;
-  --line: #e2d8c4;
-  --accent: #a83526;
-  --accent-soft: #f6e7df;
-  --shadow-win: 0 26px 60px -20px rgb(70 50 20 / .34), 0 4px 12px rgb(70 50 20 / .07);
-  --shadow-card: 0 8px 22px -10px rgb(70 50 20 / .22);
-  --code-bg: #272822;
-  --code-bar: #31322b;
+  --bg: #f0f0ef;
+  --head: #e8e8e7;
+  --win: #fff;
+  --bar: #ececeb;
+  --card: #fff;
+  --soft-bg: #f3f3f2;
+  --text: #1c1c1c;
+  --muted: #5f5f5f;
+  --line: #dadad9;
+  --accent: #111;
+  --accent-soft: #e4e4e3;
+  --shadow-win: 0 26px 60px -20px rgb(0 0 0 / .32), 0 4px 12px rgb(0 0 0 / .06);
+  --shadow-card: 0 8px 22px -10px rgb(0 0 0 / .2);
+  --code-bg: #232323;
+  --code-bar: #2e2e2e;
   --mono: "Cascadia Mono", "JetBrains Mono", "SF Mono", Menlo, Consolas, "Noto Sans Mono CJK SC", "Microsoft YaHei", monospace;
   --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", sans-serif;
   --serif: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", serif;
@@ -41,10 +41,10 @@
   --code-bar: #191c27;
 }
 
-/* 封面用的颜色。浅色三种都是纸底，只换深浅；深色三种换色相 */
-.cover { --a: #3f4d49; --b: #a9ae9c; --w: #fffaf0; --k: #2f2b26; --r: #b83a2a; background: linear-gradient(160deg, #f1e7d3, #e4d8bf); }
-.cover.tone-1 { --a: #46525c; --b: #b3ada0; background: linear-gradient(160deg, #ebe5d8, #dad3c3); }
-.cover.tone-2 { --a: #5a4a3a; --b: #c2ab86; background: linear-gradient(160deg, #f4e9d6, #e8d6b8); }
+/* 封面用的颜色。浅色只有墨的浓淡，强调用最浓的墨；深色三种换色相 */
+.cover { --a: #6e6e6e; --b: #b9b9b9; --w: #fff; --k: #1c1c1c; --r: #141414; background: linear-gradient(160deg, #f0f0f0, #dadada); }
+.cover.tone-1 { --a: #626262; --b: #acacac; background: linear-gradient(160deg, #e6e6e6, #cbcbcb); }
+.cover.tone-2 { --a: #7a7a7a; --b: #c4c4c4; background: linear-gradient(160deg, #f7f7f7, #e6e6e6); }
 [data-theme="dark"] .cover { --a: #7f86ff; --b: #474e80; --w: #eef0ff; --k: #cdd2ff; --r: #ff8a5c; background: linear-gradient(150deg, #232845, #161929); }
 [data-theme="dark"] .cover.tone-1 { --a: #45cbbb; --b: #2a6b6b; --k: #c8f3ec; background: linear-gradient(150deg, #153d42, #131e27); }
 [data-theme="dark"] .cover.tone-2 { --a: #d987e6; --b: #6f4a7c; --k: #f3d6f7; background: linear-gradient(150deg, #43264a, #1d1726); }
@@ -62,7 +62,7 @@ body {
 }
 [data-theme="light"] body {
   /* 宣纸的颗粒 */
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .24 0 0 0 0 .15 0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .2 0 0 0 0 .2 0 0 0 .1 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
 }
 [data-theme="dark"] body {
   background-image: radial-gradient(900px 560px at 10% 0, rgb(66 70 170 / .34), transparent), radial-gradient(860px 560px at 94% 40px, rgb(15 122 122 / .28), transparent);
@@ -104,7 +104,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* 山水。首页放在最上面，其他页面是固定在底部的壁纸 */
 .hills { position: absolute; inset: 0; width: 100%; height: 100%; }
-.hills stop { stop-color: #2f2b26; }
+.hills stop { stop-color: #141414; }
 .wallpaper { position: fixed; right: 0; bottom: 0; left: 0; z-index: -1; height: 46vh; }
 [data-theme="dark"] .wallpaper, [data-theme="dark"] .hero > svg { display: none; }
 
@@ -114,10 +114,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero h1 { margin: 0; font: 700 80px/1.12 var(--serif); letter-spacing: -1px; }
 .eyebrow { margin: 0 0 10px; color: var(--accent); font: 14px/1.6 var(--mono); letter-spacing: 3px; }
 .lead { max-width: 540px; margin: 16px 0 0; color: var(--muted); font-size: 18px; }
-.birds { position: absolute; top: 122px; left: 62%; width: 80px; fill: none; stroke: #2f2b26; stroke-opacity: .5; stroke-width: 2; stroke-linecap: round; }
+[data-theme="light"] .lead { color: #333; } /* 第二行会压在山上，要深一点 */
+.birds { position: absolute; top: 122px; left: 62%; width: 80px; fill: none; stroke: #1c1c1c; stroke-opacity: .5; stroke-width: 2; stroke-linecap: round; }
 .motto { display: flex; flex: none; flex-direction: row-reverse; gap: 20px; padding-top: 6px; font: 30px/1.36 var(--brush); }
 .motto span { width: 1em; }
-.motto b { align-self: flex-end; display: grid; place-items: center; width: 48px; height: 48px; margin: 0 4px 0 0; border-radius: 6px; background: #b83a2a; box-shadow: inset 0 0 0 3px #b83a2a, inset 0 0 0 4px rgb(246 239 228 / .55); color: #f6efe4; font: 700 22px var(--serif); transform: rotate(-4deg); }
+.motto b { align-self: flex-end; display: grid; place-items: center; width: 48px; height: 48px; margin: 0 4px 0 0; border-radius: 6px; background: #1c1c1c; box-shadow: inset 0 0 0 3px #1c1c1c, inset 0 0 0 4px rgb(255 255 255 / .5); color: #fff; font: 700 22px var(--serif); transform: rotate(-4deg); }
 [data-theme="dark"] .hero-in { align-items: center; padding: 40px 28px 46px; }
 .hero .h1 { margin: 0; font-size: 44px; font-weight: 700; line-height: 1.32; }
 .hero .h1 em { background: linear-gradient(90deg, #a3a8ff, #5fd3c8); -webkit-background-clip: text; background-clip: text; color: transparent; font-style: normal; }
@@ -199,7 +200,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .prose li::marker { color: var(--accent); }
 .prose li > p { margin: 0 0 8px; }
 .prose a { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent); text-underline-offset: 3px; }
-.prose a:hover { text-decoration-color: currentColor; }
+[data-theme="light"] .prose a { text-decoration-color: #8a8a8a; }
+.prose a:hover, [data-theme="light"] .prose a:hover { text-decoration-color: currentColor; }
 .prose .headerlink { display: none; }
 .prose img { display: block; margin: 26px auto; border-radius: 10px; }
 .prose blockquote { margin: 0 0 20px; padding: 14px 22px; border-left: 3px solid var(--accent); border-radius: 0 10px 10px 0; background: var(--soft-bg); }
@@ -275,8 +277,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .folders a { display: flex; flex-direction: column; align-items: center; padding: 18px 8px 14px; border-radius: 12px; color: var(--text); }
 .folders a:hover { background: var(--accent-soft); text-decoration: none; }
 .folders svg { width: 84px; margin-bottom: 8px; }
-.folders path { fill: #8c9a8f; }
-.folders path + path { fill: #b7c0ae; }
+.folders path { fill: #7c7c7c; }
+.folders path + path { fill: #b4b4b4; }
 [data-theme="dark"] .folders path { fill: #4f57b8; }
 [data-theme="dark"] .folders path + path { fill: #7f86ff; }
 .folders small { color: var(--muted); }
@@ -290,7 +292,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* 搜索 */
 #search { width: min(660px, calc(100vw - 32px)); max-height: 76vh; margin: 11vh auto 0; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--win); box-shadow: var(--shadow-win); color: var(--text); }
-#search::backdrop { background: rgb(20 16 10 / .42); }
+#search::backdrop { background: rgb(0 0 0 / .42); }
 #search form { display: flex; gap: 8px; }
 #search input { flex: 1; min-width: 0; padding: 9px 14px; border: 0; border-radius: 10px; background: var(--soft-bg); color: inherit; font: inherit; font-size: 18px; }
 #search form button { padding: 0 14px; border: 0; border-radius: 9px; background: none; color: var(--muted); }
@@ -300,12 +302,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 #search li:first-child { margin-top: 8px; }
 #search li small { display: block; color: var(--muted); line-height: 1.6; }
 #search mark { background: none; color: var(--accent); font-weight: 600; }
+[data-theme="light"] #search mark { background: #dcdcdb; }
 #search .none { padding: 14px 12px 4px; color: var(--muted); }
 
 .site-footer { margin-top: 64px; padding: 26px 24px 32px; color: var(--muted); font-size: 13.5px; text-align: center; }
 .site-footer p { margin: 0 0 4px; }
 .site-footer a { margin: 0 8px; color: inherit; }
-[data-theme="light"] .inner .site-footer { color: #4b443a; }
+[data-theme="light"] .inner .site-footer { color: #404040; }
 
 @media (max-width: 1099px) { .hero-term { width: auto; } .term p > span:first-child { flex-basis: 178px; } }
 @media (max-width: 960px) {
@@ -349,6 +352,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important; } }
 @media print {
+  /* 默认是深色，打印时换回白底黑字 */
+  :root[data-theme="dark"] { color-scheme: light; --bg: #fff; --win: #fff; --bar: #ececeb; --card: #fff; --soft-bg: #f3f3f2; --text: #1c1c1c; --muted: #5f5f5f; --line: #dadad9; --accent: #111; }
+  [data-theme="dark"] body { background-image: none; }
   .site-header, .wallpaper, .toc-side, .toc-mobile, .article footer, .prev-next, #comments, .site-footer, .copy { display: none !important; }
   .win { border: 0; box-shadow: none; }
 }

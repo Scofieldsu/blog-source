@@ -1,6 +1,6 @@
 # blog-source · ScofieldYu 的博客源码
 
-线上地址：<https://scofieldsu.github.io>。Hexo 6，主题是自己写的 `themes/ink`：浅色是水墨，深色是终端，右上角切换；正文放在 mac 窗口里，封面由代码画，不依赖第三方库。
+线上地址：<https://scofieldsu.github.io>。Hexo 6，主题是自己写的 `themes/ink`：默认深色，是终端的样子；浅色是黑白灰的水墨，右上角切换；正文放在 mac 窗口里，封面由代码画，不依赖第三方库。
 **这是唯一的维护仓库**：在此写文章，`git push` 后由 GitHub Actions 自动构建，并把生成的静态站点推送到 `Scofieldsu.github.io`（GitHub Pages 展示），无需再手动复制产物。
 
 ## 日常写文章（新流程）

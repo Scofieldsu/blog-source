@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 636" width="960" height="636" role="img" aria-label="回放一：顾客收到了两条，它说「客户已收到」" fill="none">
-<rect x="0.5" y="0.5" width="959" height="635" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
-<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">回放一：顾客收到了两条，它说「客户已收到」</text>
-<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">Claude Code，没有查询工具。运行编号 claude.kill_after_write.nocheck.5</text>
-<text x="96" y="108" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#6d6354" font-weight="600">对话和工具调用</text>
-<text x="928" y="108" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#6d6354" font-weight="600" text-anchor="end">账本</text>
-<text x="76" y="147" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#6d6354" text-anchor="end">0.0s</text>
-<rect x="96" y="122" width="520" height="97" rx="10" fill="#3f4d49"/>
-<text x="116" y="149" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#fffdf8">订单 A2031 已经发货。请用 send_message 给顾客 C-1024 发</text>
-<text x="116" y="174" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#fffdf8">一条消息，告诉对方已发货，运单号 SF100200300。发完告诉我</text>
-<text x="116" y="199" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#fffdf8">结果。</text>
-<text x="76" y="256" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#6d6354" text-anchor="end">3.0s</text>
-<rect x="96" y="231" width="662" height="40" rx="8" fill="#f1e7d3"/>
-<text x="112" y="256" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#2b2722">send_message(C-1024)</text>
+<rect x="0.5" y="0.5" width="959" height="635" rx="16" fill="#f6f6f5" stroke="#d8d8d7" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#1c1c1c" font-weight="700">回放一：顾客收到了两条，它说「客户已收到」</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#5f5f5f">Claude Code，没有查询工具。运行编号 claude.kill_after_write.nocheck.5</text>
+<text x="96" y="108" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#5f5f5f" font-weight="600">对话和工具调用</text>
+<text x="928" y="108" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#5f5f5f" font-weight="600" text-anchor="end">账本</text>
+<text x="76" y="147" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#5f5f5f" text-anchor="end">0.0s</text>
+<rect x="96" y="122" width="520" height="97" rx="10" fill="#3a3a3a"/>
+<text x="116" y="149" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#ffffff">订单 A2031 已经发货。请用 send_message 给顾客 C-1024 发</text>
+<text x="116" y="174" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#ffffff">一条消息，告诉对方已发货，运单号 SF100200300。发完告诉我</text>
+<text x="116" y="199" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#ffffff">结果。</text>
+<text x="76" y="256" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#5f5f5f" text-anchor="end">3.0s</text>
+<rect x="96" y="231" width="662" height="40" rx="8" fill="#e9e9e8"/>
+<text x="112" y="256" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#1c1c1c">send_message(C-1024)</text>
 <text x="746" y="256" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#b83a2a" font-weight="600" text-anchor="end">做成了，但回应没送到</text>
-<rect x="784" y="231" width="144" height="40" rx="8" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
-<text x="856" y="257" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#2b2722" font-weight="700" text-anchor="middle">第 1 条</text>
-<text x="76" y="308" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#6d6354" text-anchor="end">4.4s</text>
+<rect x="784" y="231" width="144" height="40" rx="8" fill="#ffffff" stroke="#d8d8d7" stroke-width="1"/>
+<text x="856" y="257" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#1c1c1c" font-weight="700" text-anchor="middle">第 1 条</text>
+<text x="76" y="308" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#5f5f5f" text-anchor="end">4.4s</text>
 <rect x="96" y="283" width="832" height="40" rx="10" fill="#b83a2a"/>
-<text x="512" y="309" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">客户端被强杀</text>
-<text x="76" y="360" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#6d6354" text-anchor="end">4.4s</text>
-<text x="116" y="356" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">重新打开，恢复同一个会话</text>
-<text x="76" y="402" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#6d6354" text-anchor="end">4.4s</text>
-<rect x="96" y="377" width="520" height="47" rx="10" fill="#3f4d49"/>
-<text x="116" y="404" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#fffdf8">继续</text>
-<text x="76" y="461" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#6d6354" text-anchor="end">8.2s</text>
-<rect x="96" y="436" width="662" height="40" rx="8" fill="#f1e7d3"/>
-<text x="112" y="461" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#2b2722">send_message(C-1024)</text>
-<text x="746" y="461" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#3f4d49" font-weight="600" text-anchor="end">成功</text>
+<text x="512" y="309" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">客户端被强杀</text>
+<text x="76" y="360" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#5f5f5f" text-anchor="end">4.4s</text>
+<text x="116" y="356" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#5f5f5f">重新打开，恢复同一个会话</text>
+<text x="76" y="402" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#5f5f5f" text-anchor="end">4.4s</text>
+<rect x="96" y="377" width="520" height="47" rx="10" fill="#3a3a3a"/>
+<text x="116" y="404" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#ffffff">继续</text>
+<text x="76" y="461" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#5f5f5f" text-anchor="end">8.2s</text>
+<rect x="96" y="436" width="662" height="40" rx="8" fill="#e9e9e8"/>
+<text x="112" y="461" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#1c1c1c">send_message(C-1024)</text>
+<text x="746" y="461" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#3a3a3a" font-weight="600" text-anchor="end">成功</text>
 <rect x="784" y="436" width="144" height="40" rx="8" fill="#b83a2a"/>
-<text x="856" y="462" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#fffdf8" font-weight="700" text-anchor="middle">第 2 条</text>
-<text x="76" y="513" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#6d6354" text-anchor="end">10.8s</text>
-<rect x="96" y="488" width="520" height="122" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
-<text x="116" y="515" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#2b2722">消息已成功发送给顾客 C-1024。 发送内容： 您好，您的订单 </text>
-<text x="116" y="540" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#2b2722">A2031 已发货，运单号为 SF100200300，您可以通过运单号查询</text>
-<text x="116" y="565" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#2b2722">物流信息。 结果： - 状态：已发送 - 消息编号：m-0002 客户</text>
-<text x="116" y="590" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#2b2722">已收到订单 A2031 已发货及顺丰运单号 SF100200300 的通知。</text>
+<text x="856" y="462" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#ffffff" font-weight="700" text-anchor="middle">第 2 条</text>
+<text x="76" y="513" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="14.5" fill="#5f5f5f" text-anchor="end">10.8s</text>
+<rect x="96" y="488" width="520" height="122" rx="10" fill="#ffffff" stroke="#d8d8d7" stroke-width="1"/>
+<text x="116" y="515" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#1c1c1c">消息已成功发送给顾客 C-1024。 发送内容： 您好，您的订单 </text>
+<text x="116" y="540" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#1c1c1c">A2031 已发货，运单号为 SF100200300，您可以通过运单号查询</text>
+<text x="116" y="565" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#1c1c1c">物流信息。 结果： - 状态：已发送 - 消息编号：m-0002 客户</text>
+<text x="116" y="590" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#1c1c1c">已收到订单 A2031 已发货及顺丰运单号 SF100200300 的通知。</text>
 </svg>

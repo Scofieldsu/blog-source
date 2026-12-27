@@ -7,7 +7,7 @@
     return el;
   };
 
-  // 深色 / 浅色。第一次跟随系统，手动切过就记住
+  // 深色 / 浅色。默认深色，手动切过就记住
   $('#toggle-theme').addEventListener('click', () => {
     const root = document.documentElement;
     const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
