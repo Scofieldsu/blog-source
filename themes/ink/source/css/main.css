@@ -2,19 +2,19 @@
    默认深色；手动切过的，由 head 里的一行脚本换成上次的。 */
 :root {
   color-scheme: light;
-  --bg: #f0f0ef;
-  --head: #e8e8e7;
+  --bg: #fcfcfc;
+  --head: #fff;
   --win: #fff;
-  --bar: #ececeb;
+  --bar: #f7f7f7;
   --card: #fff;
-  --soft-bg: #f3f3f2;
-  --text: #1c1c1c;
-  --muted: #5f5f5f;
-  --line: #dadad9;
+  --soft-bg: #f6f6f6;
+  --text: #151515;
+  --muted: #505050;
+  --line: #e4e4e4;
   --accent: #111;
-  --accent-soft: #e4e4e3;
-  --shadow-win: 0 26px 60px -20px rgb(0 0 0 / .32), 0 4px 12px rgb(0 0 0 / .06);
-  --shadow-card: 0 8px 22px -10px rgb(0 0 0 / .2);
+  --accent-soft: #eee;
+  --shadow-win: 0 24px 56px -24px rgb(0 0 0 / .2), 0 2px 8px rgb(0 0 0 / .04);
+  --shadow-card: 0 8px 22px -12px rgb(0 0 0 / .14);
   --code-bg: #232323;
   --code-bar: #2e2e2e;
   --mono: "Cascadia Mono", "JetBrains Mono", "SF Mono", Menlo, Consolas, "Noto Sans Mono CJK SC", "Microsoft YaHei", monospace;
@@ -42,9 +42,9 @@
 }
 
 /* 封面用的颜色。浅色只有墨的浓淡，强调用最浓的墨；深色三种换色相 */
-.cover { --a: #6e6e6e; --b: #b9b9b9; --w: #fff; --k: #1c1c1c; --r: #141414; background: linear-gradient(160deg, #f0f0f0, #dadada); }
-.cover.tone-1 { --a: #626262; --b: #acacac; background: linear-gradient(160deg, #e6e6e6, #cbcbcb); }
-.cover.tone-2 { --a: #7a7a7a; --b: #c4c4c4; background: linear-gradient(160deg, #f7f7f7, #e6e6e6); }
+.cover { --a: #6e6e6e; --b: #b9b9b9; --w: #fff; --k: #1c1c1c; --r: #141414; background: linear-gradient(160deg, #fafafa, #ededed); }
+.cover.tone-1 { --a: #626262; --b: #acacac; background: linear-gradient(160deg, #f5f5f5, #e4e4e4); }
+.cover.tone-2 { --a: #7a7a7a; --b: #c4c4c4; background: linear-gradient(160deg, #fdfdfd, #f2f2f2); }
 [data-theme="dark"] .cover { --a: #7f86ff; --b: #474e80; --w: #eef0ff; --k: #cdd2ff; --r: #ff8a5c; background: linear-gradient(150deg, #232845, #161929); }
 [data-theme="dark"] .cover.tone-1 { --a: #45cbbb; --b: #2a6b6b; --k: #c8f3ec; background: linear-gradient(150deg, #153d42, #131e27); }
 [data-theme="dark"] .cover.tone-2 { --a: #d987e6; --b: #6f4a7c; --k: #f3d6f7; background: linear-gradient(150deg, #43264a, #1d1726); }
@@ -62,7 +62,7 @@ body {
 }
 [data-theme="light"] body {
   /* 宣纸的颗粒 */
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .2 0 0 0 0 .2 0 0 0 .1 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .2 0 0 0 0 .2 0 0 0 .03 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
 }
 [data-theme="dark"] body {
   background-image: radial-gradient(900px 560px at 10% 0, rgb(66 70 170 / .34), transparent), radial-gradient(860px 560px at 94% 40px, rgb(15 122 122 / .28), transparent);
@@ -103,7 +103,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tools svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* 山水。首页放在最上面，其他页面是固定在底部的壁纸 */
-.hills { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hills { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .5; }
 .hills stop { stop-color: #141414; }
 .wallpaper { position: fixed; right: 0; bottom: 0; left: 0; z-index: -1; height: 46vh; }
 [data-theme="dark"] .wallpaper, [data-theme="dark"] .hero > svg { display: none; }

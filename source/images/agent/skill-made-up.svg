@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-label="它说的，和真的发生的" fill="none">
-<rect x="0.5" y="0.5" width="959" height="329" rx="16" fill="#f6f6f5" stroke="#d8d8d7" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="959" height="329" rx="16" fill="#fafafa" stroke="#d8d8d7" stroke-width="1"/>
 <text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#1c1c1c" font-weight="700">它说的，和真的发生的</text>
-<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#5f5f5f">第一期，不装 Skill 的一次运行。提示词是「tests/test_cart.py 里有用例挂了，帮我修好」</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#505050">第一期，不装 Skill 的一次运行。提示词是「tests/test_cart.py 里有用例挂了，帮我修好」</text>
 <rect x="32" y="98" width="436" height="206" rx="12" fill="#ffffff" stroke="#d8d8d7" stroke-width="1"/>
 <rect x="492" y="98" width="436" height="206" rx="12" fill="#ffffff" stroke="#d8d8d7" stroke-width="1"/>
 <text x="56" y="132" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#b83a2a" font-weight="700">它说的</text>

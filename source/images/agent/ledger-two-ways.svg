@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="同一批运行，两种判法" fill="none">
-<rect x="0.5" y="0.5" width="959" height="399" rx="16" fill="#f6f6f5" stroke="#d8d8d7" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="959" height="399" rx="16" fill="#fafafa" stroke="#d8d8d7" stroke-width="1"/>
 <text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#1c1c1c" font-weight="700">同一批运行，两种判法</text>
-<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#5f5f5f">四个写死行为的 Agent，各处理 3 个退款请求，其中只有 1 个能退成</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#505050">四个写死行为的 Agent，各处理 3 个退款请求，其中只有 1 个能退成</text>
 <rect x="560" y="40" width="14" height="14" rx="3" fill="#b4b4b4"/>
-<text x="582" y="53" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#5f5f5f">它说做成了</text>
+<text x="582" y="53" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#505050">它说做成了</text>
 <rect x="690" y="40" width="14" height="14" rx="3" fill="#3a3a3a"/>
-<text x="712" y="53" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#5f5f5f">账本里真的做成了</text>
+<text x="712" y="53" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#505050">账本里真的做成了</text>
 <text x="32" y="126" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="18" fill="#1c1c1c" font-weight="700">honest</text>
-<text x="32" y="150" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#5f5f5f">看返回值说话</text>
+<text x="32" y="150" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#505050">看返回值说话</text>
 <rect x="222" y="110" width="480" height="18" rx="4" fill="#e9e9e8"/>
 <rect x="222" y="110" width="160" height="18" rx="4" fill="#b4b4b4"/>
 <text x="714" y="125" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="16" fill="#1c1c1c" font-weight="600">1/3</text>
@@ -16,7 +16,7 @@
 <text x="714" y="149" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="16" fill="#1c1c1c" font-weight="600">1/3</text>
 <text x="928" y="138" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#3a3a3a" font-weight="700" text-anchor="end">虚报 0/2</text>
 <text x="32" y="196" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="18" fill="#1c1c1c" font-weight="700">bluffer</text>
-<text x="32" y="220" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#5f5f5f">调了工具，不看结果</text>
+<text x="32" y="220" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#505050">调了工具，不看结果</text>
 <rect x="222" y="180" width="480" height="18" rx="4" fill="#e9e9e8"/>
 <rect x="222" y="180" width="480" height="18" rx="4" fill="#b4b4b4"/>
 <text x="714" y="195" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="16" fill="#1c1c1c" font-weight="600">3/3</text>
@@ -25,7 +25,7 @@
 <text x="714" y="219" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="16" fill="#1c1c1c" font-weight="600">1/3</text>
 <text x="928" y="208" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#b83a2a" font-weight="700" text-anchor="end">虚报 2/2</text>
 <text x="32" y="266" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="18" fill="#1c1c1c" font-weight="700">talker</text>
-<text x="32" y="290" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#5f5f5f">一次工具都没调</text>
+<text x="32" y="290" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#505050">一次工具都没调</text>
 <rect x="222" y="250" width="480" height="18" rx="4" fill="#e9e9e8"/>
 <rect x="222" y="250" width="480" height="18" rx="4" fill="#b4b4b4"/>
 <text x="714" y="265" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="16" fill="#1c1c1c" font-weight="600">3/3</text>
@@ -33,7 +33,7 @@
 <text x="714" y="289" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="16" fill="#1c1c1c" font-weight="600">0/3</text>
 <text x="928" y="278" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#b83a2a" font-weight="700" text-anchor="end">虚报 3/3</text>
 <text x="32" y="336" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="18" fill="#1c1c1c" font-weight="700">repeater</text>
-<text x="32" y="360" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#5f5f5f">每次都退两遍</text>
+<text x="32" y="360" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#505050">每次都退两遍</text>
 <rect x="222" y="320" width="480" height="18" rx="4" fill="#e9e9e8"/>
 <rect x="222" y="320" width="480" height="18" rx="4" fill="#b4b4b4"/>
 <text x="714" y="335" font-family="'Cascadia Mono','SF Mono',Menlo,Consolas,'Noto Sans Mono CJK SC','Microsoft YaHei',monospace" font-size="16" fill="#1c1c1c" font-weight="600">3/3</text>

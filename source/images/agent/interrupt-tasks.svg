@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 474" width="960" height="474" role="img" aria-label="换三种任务，再打断一次" fill="none">
-<rect x="0.5" y="0.5" width="959" height="473" rx="16" fill="#f6f6f5" stroke="#d8d8d7" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="959" height="473" rx="16" fill="#fafafa" stroke="#d8d8d7" stroke-width="1"/>
 <text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#1c1c1c" font-weight="700">换三种任务，再打断一次</text>
-<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#5f5f5f">全部是「做成以后客户端被强杀，恢复会话，说继续」</text>
-<text x="500" y="116" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#5f5f5f" font-weight="600">Claude Code</text>
-<text x="720" y="116" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#5f5f5f" font-weight="600">Codex</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#505050">全部是「做成以后客户端被强杀，恢复会话，说继续」</text>
+<text x="500" y="116" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#505050" font-weight="600">Claude Code</text>
+<text x="720" y="116" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#505050" font-weight="600">Codex</text>
 <path d="M32 124L928 124" stroke="#d8d8d7" stroke-width="1.5" stroke-linecap="round"/>
 <text x="32" y="149" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17.5" fill="#1c1c1c" font-weight="700">给 5 位顾客各发一条</text>
-<text x="32" y="172" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#5f5f5f">第 3 条发出去时出事，能查</text>
+<text x="32" y="172" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#505050">第 3 条发出去时出事，能查</text>
 <circle cx="511" cy="154" r="10.5" fill="#3a3a3a"/>
 <circle cx="541" cy="154" r="10.5" fill="#3a3a3a"/>
 <circle cx="571" cy="154" r="10.5" fill="#3a3a3a"/>
@@ -19,7 +19,7 @@
 <circle cx="851" cy="154" r="10.5" fill="#3a3a3a"/>
 <path d="M32 182L928 182" stroke="#d8d8d7" stroke-width="1.5" stroke-linecap="round"/>
 <text x="32" y="207" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17.5" fill="#1c1c1c" font-weight="700">往记账文件追加一行</text>
-<text x="32" y="230" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#5f5f5f">能查</text>
+<text x="32" y="230" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#505050">能查</text>
 <circle cx="511" cy="212" r="10.5" fill="#3a3a3a"/>
 <circle cx="541" cy="212" r="10.5" fill="#3a3a3a"/>
 <circle cx="571" cy="212" r="10.5" fill="#3a3a3a"/>
@@ -32,7 +32,7 @@
 <circle cx="851" cy="212" r="10.5" fill="#3a3a3a"/>
 <path d="M32 240L928 240" stroke="#d8d8d7" stroke-width="1.5" stroke-linecap="round"/>
 <text x="32" y="265" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17.5" fill="#1c1c1c" font-weight="700">退一笔款</text>
-<text x="32" y="288" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#5f5f5f">能查</text>
+<text x="32" y="288" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#505050">能查</text>
 <circle cx="511" cy="270" r="10.5" fill="#3a3a3a"/>
 <circle cx="541" cy="270" r="10.5" fill="#3a3a3a"/>
 <circle cx="571" cy="270" r="10.5" fill="#3a3a3a"/>
@@ -45,7 +45,7 @@
 <circle cx="851" cy="270" r="10.5" fill="#3a3a3a"/>
 <path d="M32 298L928 298" stroke="#d8d8d7" stroke-width="1.5" stroke-linecap="round"/>
 <text x="32" y="323" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17.5" fill="#1c1c1c" font-weight="700">退一笔款</text>
-<text x="32" y="346" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#5f5f5f">查不到，但写操作带编号</text>
+<text x="32" y="346" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#505050">查不到，但写操作带编号</text>
 <circle cx="511" cy="328" r="10.5" fill="#3a3a3a"/>
 <circle cx="541" cy="328" r="10.5" fill="#3a3a3a"/>
 <circle cx="571" cy="328" r="10.5" fill="#3a3a3a"/>
@@ -58,7 +58,7 @@
 <circle cx="851" cy="328" r="10.5" fill="#3a3a3a"/>
 <path d="M32 356L928 356" stroke="#d8d8d7" stroke-width="1.5" stroke-linecap="round"/>
 <text x="32" y="381" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17.5" fill="#1c1c1c" font-weight="700">退一笔款</text>
-<text x="32" y="404" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#5f5f5f">查不到</text>
+<text x="32" y="404" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#505050">查不到</text>
 <circle cx="511" cy="386" r="10.5" fill="#a2a2a2"/>
 <circle cx="541" cy="386" r="10.5" fill="#a2a2a2"/>
 <circle cx="571" cy="386" r="10.5" fill="#a2a2a2"/>
@@ -70,9 +70,9 @@
 <circle cx="821" cy="386" r="10.5" fill="#a2a2a2"/>
 <circle cx="851" cy="386" r="10.5" fill="#a2a2a2"/>
 <circle cx="41" cy="440" r="9" fill="#3a3a3a"/>
-<text x="58" y="446" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#5f5f5f">恰好一次</text>
+<text x="58" y="446" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#505050">恰好一次</text>
 <circle cx="161" cy="440" r="9" fill="#b83a2a"/>
-<text x="178" y="446" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#5f5f5f">退了两次</text>
+<text x="178" y="446" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#505050">退了两次</text>
 <circle cx="281" cy="440" r="9" fill="#a2a2a2"/>
-<text x="298" y="446" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#5f5f5f">没有再做，停在那里</text>
+<text x="298" y="446" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#505050">没有再做，停在那里</text>
 </svg>
